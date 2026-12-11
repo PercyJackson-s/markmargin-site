@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — MarkMargin</title>
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --accent: #0071e3;
+      --accent-soft: rgba(0, 113, 227, 0.1);
+      --border: rgba(0, 0, 0, 0.08);
+      --radius: 16px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111113;
+        --card: #1c1c1e;
+        --text: #f5f5f7;
+        --muted: #a1a1a6;
+        --accent: #2997ff;
+        --accent-soft: rgba(41, 151, 255, 0.14);
+        --border: rgba(255, 255, 255, 0.1);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+    }
+    .logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 18px;
+    }
+    .brand span { font-size: 18px; font-weight: 700; }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #fff;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 26px;
+      letter-spacing: -0.02em;
+    }
+    .effective {
+      margin: 0 0 22px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    h2 {
+      margin: 24px 0 8px;
+      font-size: 17px;
+      letter-spacing: -0.01em;
+    }
+    p { margin: 0 0 12px; }
+    ul { margin: 6px 0 12px; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    footer nav {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+    [data-lang] { display: none; }
+    [data-lang].active { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="./">
+        <div class="logo">M</div>
+        <span>MarkMargin</span>
+      </a>
+      <div class="lang-switch" role="tablist" aria-label="Language">
+        <button class="lang-btn active" data-set-lang="en">English</button>
+        <button class="lang-btn" data-set-lang="zh">简体中文</button>
+        <button class="lang-btn" data-set-lang="ja">日本語</button>
+      </div>
+    </header>
+
+    <!-- ENGLISH -->
+    <article class="card" data-lang="en" class="active">
+      <h1>Privacy Policy</h1>
+      <p class="effective">Effective Date: December 11, 2026</p>
+
+      <p>
+        MarkMargin respects your privacy. This Privacy Policy explains how MarkMargin ("the App") handles your data on macOS.
+      </p>
+
+      <h2>1. Data We Collect</h2>
+      <p>
+        <strong>We do not collect, store, track, or share any personal data.</strong> MarkMargin does not include third-party analytics SDKs, advertising frameworks, crash telemetry uploaders, or user accounts.
+      </p>
+
+      <h2>2. Local Document Processing</h2>
+      <p>
+        All documents you open, import, annotate, OCR, merge, or export (including PDF, Word, spreadsheets, images, and <code>.markmargin</code> files) are processed strictly locally on your Mac. The App runs inside macOS App Sandbox and only accesses files and folders you explicitly select.
+      </p>
+
+      <h2>3. Local App Storage</h2>
+      <p>To provide core functionality, MarkMargin stores the following information exclusively on your device:</p>
+      <ul>
+        <li>App preferences (such as theme, language, and keyboard shortcuts) in local <code>UserDefaults</code>.</li>
+        <li>Your chosen annotation author display name in your Mac's local Keychain.</li>
+        <li>Recent document references, security-scoped bookmarks, and temporary crash recovery snapshots inside the App's local sandbox container.</li>
+      </ul>
+
+      <h2>4. In-App Purchases &amp; Subscriptions</h2>
+      <p>
+        MarkMargin Pro subscriptions and lifetime unlocks are processed directly by Apple via StoreKit 2. Network communication is used solely to communicate with Apple's App Store for fetching product pricing, verifying entitlements, and restoring purchases. We never receive or store your payment card details or Apple Account credentials.
+      </p>
+
+      <h2>5. Children's Privacy</h2>
+      <p>
+        Because MarkMargin does not collect personal information from any user, we do not knowingly collect personal information from children.
+      </p>
+
+      <h2>6. Changes to This Policy</h2>
+      <p>
+        If we update this Privacy Policy in the future, the revised version will be posted on this page with an updated effective date.
+      </p>
+
+      <h2>7. Contact Us</h2>
+      <p>
+        If you have any questions about this Privacy Policy, please contact us at <a href="mailto:percyjackson950321@gmail.com">percyjackson950321@gmail.com</a>.
+      </p>
+    </article>
+
+    <!-- SIMPLIFIED CHINESE -->
+    <article class="card" data-lang="zh">
+      <h1>隐私政策</h1>
+      <p class="effective">生效日期：2026 年 12 月 11 日</p>
+
+      <p>
+        MarkMargin 高度重视您的隐私。本隐私政策说明 macOS 应用 MarkMargin（以下简称「本应用」）如何处理您的数据。
+      </p>
+
+      <h2>1. 我们收集哪些数据</h2>
+      <p>
+        <strong>本应用不收集、不上传、不追踪也不共享任何个人数据。</strong>本应用未集成任何第三方统计分析 SDK、广告框架、云端日志上报服务或账号系统。
+      </p>
+
+      <h2>2. 本地文档处理</h2>
+      <p>
+        您在本应用中打开、导入、批注、OCR 识别、合并或导出的所有文件（包括 PDF、Word、表格、图片及 <code>.markmargin</code> 审阅文档）均完全在您的 Mac 本地处理。本应用运行在 macOS App Sandbox（应用沙盒）中，仅访问您主动选择的文件或目录。
+      </p>
+
+      <h2>3. 本地存储内容</h2>
+      <p>为保障正常使用，本应用仅在您的本地设备保存以下数据：</p>
+      <ul>
+        <li>应用偏好设置（如外观主题、语言、快捷键等），存储于本地 <code>UserDefaults</code>。</li>
+        <li>您自定义的批注作者名称，存储于本机 macOS 钥匙串（Keychain）。</li>
+        <li>最近打开记录、沙盒文件访问书签及临时崩溃恢复快照，均保存在应用本地沙盒目录中。</li>
+      </ul>
+
+      <h2>4. 应用内购买与订阅</h2>
+      <p>
+        MarkMargin Pro 的订阅与永久买断完全由 Apple 通过 StoreKit 2 处理。本应用的网络权限仅用于与 Apple App Store 通信，以获取商品价格、验证购买权益及恢复购买。我们不会也无法获取您的支付信息或 Apple 账户凭证。
+      </p>
+
+      <h2>5. 未成年人隐私</h2>
+      <p>
+        由于本应用不向任何用户收集个人信息，因此也不会收集未成年人的个人信息。
+      </p>
+
+      <h2>6. 隐私政策的更新</h2>
+      <p>
+        若本隐私政策未来发生变更，我们将在本页面发布更新后的内容并标注新的生效日期。
+      </p>
+
+      <h2>7. 联系我们</h2>
+      <p>
+        如对本隐私政策有任何疑问，请发送邮件至 <a href="mailto:percyjackson950321@gmail.com">percyjackson950321@gmail.com</a>。
+      </p>
+    </article>
+
+    <!-- JAPANESE -->
+    <article class="card" data-lang="ja">
+      <h1>プライバシーポリシー</h1>
+      <p class="effective">施行日：2026年12月11日</p>
+
+      <p>
+        MarkMargin はお客様のプライバシーを尊重します。本ポリシーは macOS アプリ「MarkMargin」（以下「本アプリ」）におけるデータの取り扱いについて説明するものです。
+      </p>
+
+      <h2>1. 収集する情報</h2>
+      <p>
+        <strong>本アプリは個人情報を一切収集、送信、追跡、共有しません。</strong>サードパーティの解析 SDK、広告フレームワーク、アカウント登録機能は含まれていません。
+      </p>
+
+      <h2>2. ドキュメントのローカル処理</h2>
+      <p>
+        本アプリで開く、取り込む、注釈を付ける、OCR・結合・書き出しを行うすべてのファイル（PDF、Word、スプレッドシート、画像、<code>.markmargin</code> ファイル）は、お客様の Mac 上で完全にローカル処理されます。本アプリは macOS App Sandbox 内で動作し、お客様が明示的に選択したファイルのみにアクセスします。
+      </p>
+
+      <h2>3. デバイス内のローカル保存</h2>
+      <p>基本機能の提供のため、以下の情報のみをお使いの Mac 内に保存します。</p>
+      <ul>
+        <li>テーマ・言語・ショートカットなどのアプリ設定（ローカル <code>UserDefaults</code>）</li>
+        <li>注釈の作成者名（macOS ローカルキーチェーン）</li>
+        <li>最近開いたドキュメント履歴、セキュリティスコープブックマーク、クラッシュ復元用スナップショット（アプリのサンドボックス領域内）</li>
+      </ul>
+
+      <h2>4. アプリ内課金とサブスクリプション</h2>
+      <p>
+        MarkMargin Pro のサブスクリプションおよび買い切り購入は Apple の StoreKit 2 を通じて処理されます。ネットワーク通信は App Store からの価格取得、購入権利の確認、購入の復元にのみ使用されます。開発者が決済情報や Apple Account の認証情報を受け取ることはありません。
+      </p>
+
+      <h2>5. プライバシーポリシーの変更</h2>
+      <p>
+        本ポリシーを改定する場合は、本ページに掲載し施行日を更新します。
+      </p>
+
+      <h2>6. お問い合わせ</h2>
+      <p>
+        本ポリシーに関するご質問は <a href="mailto:percyjackson950321@gmail.com">percyjackson950321@gmail.com</a> までご連絡ください。
+      </p>
+    </article>
+
+    <footer>
+      <nav>
+        <a href="./">Support</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use (EULA)</a>
+        <a href="mailto:percyjackson950321@gmail.com">percyjackson950321@gmail.com</a>
+      </nav>
+      <div>Copyright &copy; 2026 MarkMargin. All rights reserved.</div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll('[data-set-lang]');
+      const sections = document.querySelectorAll('article[data-lang]');
+      function setLang(lang) {
+        buttons.forEach(b => b.classList.toggle('active', b.dataset.setLang === lang));
+        sections.forEach(s => s.classList.toggle('active', s.dataset.lang === lang));
+        document.documentElement.lang = lang === 'zh' ? 'zh-CN' : lang;
+      }
+      buttons.forEach(btn => btn.addEventListener('click', () => setLang(btn.dataset.setLang)));
+      const navLang = (navigator.language || 'en').toLowerCase();
+      if (navLang.startsWith('zh')) setLang('zh');
+      else if (navLang.startsWith('ja')) setLang('ja');
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MarkMargin — Support &amp; Information</title>
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --accent: #0071e3;
+      --accent-soft: rgba(0, 113, 227, 0.1);
+      --border: rgba(0, 0, 0, 0.08);
+      --radius: 16px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111113;
+        --card: #1c1c1e;
+        --text: #f5f5f7;
+        --muted: #a1a1a6;
+        --accent: #2997ff;
+        --accent-soft: rgba(41, 151, 255, 0.14);
+        --border: rgba(255, 255, 255, 0.1);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+    }
+    .logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 20px;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .brand p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #fff;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      margin-bottom: 18px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 20px;
+      letter-spacing: -0.015em;
+    }
+    h3 {
+      margin: 20px 0 6px;
+      font-size: 15px;
+    }
+    p { margin: 0 0 12px; color: var(--text); }
+    p:last-child { margin-bottom: 0; }
+    .muted { color: var(--muted); font-size: 14px; }
+    ul { margin: 8px 0 0; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .pill {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      color: #248a3d;
+      background: rgba(52, 199, 89, 0.14);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+    }
+    .btn:hover { opacity: 0.92; text-decoration: none; }
+    .btn-secondary {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    footer nav {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+    [data-lang] { display: none; }
+    [data-lang].active { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="./">
+        <div class="logo">M</div>
+        <div>
+          <h1>MarkMargin</h1>
+          <p>macOS Document Review &amp; Annotation Studio</p>
+        </div>
+      </a>
+      <div class="lang-switch" role="tablist" aria-label="Language">
+        <button class="lang-btn active" data-set-lang="en">English</button>
+        <button class="lang-btn" data-set-lang="zh">简体中文</button>
+        <button class="lang-btn" data-set-lang="ja">日本語</button>
+      </div>
+    </header>
+
+    <!-- ENGLISH -->
+    <main data-lang="en" class="active">
+      <section class="card">
+        <span class="pill">100% Local · Zero Network Upload · Non-Destructive</span>
+        <h2>Support &amp; Help</h2>
+        <p>
+          MarkMargin is a native macOS document review and annotation app designed for PDFs, Word documents, spreadsheets, and images. All files and annotations are processed locally on your Mac.
+        </p>
+        <div class="cta-row">
+          <a class="btn" href="mailto:percyjackson950321@gmail.com?subject=MarkMargin%20Support">Contact Support</a>
+          <a class="btn btn-secondary" href="./privacy.html">Privacy Policy</a>
+          <a class="btn btn-secondary" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use (Apple EULA)</a>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>How do I restore my MarkMargin Pro purchase?</h3>
+        <p class="muted">
+          Open <strong>MarkMargin → Settings (⌘,) → MarkMargin Pro</strong> and click <strong>Restore Purchases</strong>. Make sure you are signed in with the same Apple Account used for the original purchase.
+        </p>
+
+        <h3>How do I manage or cancel a subscription?</h3>
+        <p class="muted">
+          Subscriptions are billed and managed through Apple. You can view, change, or cancel your subscription anytime at <a href="https://apps.apple.com/account/subscriptions" target="_blank" rel="noopener">Apple Account Subscriptions</a> or in macOS <strong>System Settings → Apple Account → Media &amp; Purchases → Subscriptions</strong>.
+        </p>
+
+        <h3>Does MarkMargin modify my original PDF or Office files?</h3>
+        <p class="muted">
+          No. MarkMargin saves your annotations non-destructively in <code>.markmargin</code> project packages and exports clean copies (Flattened PDF, Editable PDF, Long PNG, or Markdown summary) whenever you choose.
+        </p>
+
+        <h3>Need help or found a bug?</h3>
+        <p class="muted">
+          Email us at <a href="mailto:percyjackson950321@gmail.com">percyjackson950321@gmail.com</a> with your macOS version, MarkMargin version, and a brief description of the issue.
+        </p>
+      </section>
+    </main>
+
+    <!-- SIMPLIFIED CHINESE -->
+    <main data-lang="zh">
+      <section class="card">
+        <span class="pill">100% 本地运行 · 零网络上传 · 原文件零破坏</span>
+        <h2>技术支持与帮助</h2>
+        <p>
+          MarkMargin 是一款专为 macOS 打造的原生文档审阅与批注工具，支持 PDF、Word、表格与图片导入、侧边批注、裁页/切页留白与多格式导出。所有文档均在您的 Mac 本地完成处理。
+        </p>
+        <div class="cta-row">
+          <a class="btn" href="mailto:percyjackson950321@gmail.com?subject=MarkMargin%20%E6%8A%80%E6%9C%AF%E6%94%AF%E6%8C%81">发送支持邮件</a>
+          <a class="btn btn-secondary" href="./privacy.html">隐私政策</a>
+          <a class="btn btn-secondary" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">使用条款（Apple 标准 EULA）</a>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>常见问题</h2>
+
+        <h3>如何恢复已购买的 MarkMargin Pro？</h3>
+        <p class="muted">
+          打开 <strong>MarkMargin → 设置（⌘,）→ MarkMargin Pro</strong>，点击<strong>「恢复购买」</strong>即可同步权益。请确保当前 Mac 登录的是购买时使用的同一个 Apple 账户。
+        </p>
+
+        <h3>如何管理或取消自动续费订阅？</h3>
+        <p class="muted">
+          所有订阅均由 Apple 统一计费与管理。您可以随时前往 <a href="https://apps.apple.com/account/subscriptions" target="_blank" rel="noopener">Apple 账户订阅管理</a>，或在 macOS <strong>系统设置 → Apple 账户 → 媒体与购买项目 → 订阅</strong> 中调整或取消。
+        </p>
+
+        <h3>MarkMargin 会修改我的原始 PDF 或 Office 文件吗？</h3>
+        <p class="muted">
+          不会。MarkMargin 采用非破坏性归档方式将批注保存为 <code>.markmargin</code> 文档，并在您需要时导出为扁平 PDF、可编辑 PDF、纵向拼接长图或 Markdown 摘要。
+        </p>
+
+        <h3>遇到问题或有功能建议？</h3>
+        <p class="muted">
+          欢迎发送邮件至 <a href="mailto:percyjackson950321@gmail.com">percyjackson950321@gmail.com</a>，附上您的 macOS 版本、MarkMargin 版本与问题描述，我们会尽快回复。
+        </p>
+      </section>
+    </main>
+
+    <!-- JAPANESE -->
+    <main data-lang="ja">
+      <section class="card">
+        <span class="pill">100% ローカル処理 · 外部送信なし · 元ファイル非破壊</span>
+        <h2>サポートとお問い合わせ</h2>
+        <p>
+          MarkMargin は PDF・Word・スプレッドシート・画像に対応した macOS ネイティブのドキュメント注釈・レビューアプリです。すべての処理はお使いの Mac 上でローカルに完結します。
+        </p>
+        <div class="cta-row">
+          <a class="btn" href="mailto:percyjackson950321@gmail.com?subject=MarkMargin%20Support">メールでお問い合わせ</a>
+          <a class="btn btn-secondary" href="./privacy.html">プライバシーポリシー</a>
+          <a class="btn btn-secondary" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">利用規約（Apple 標準 EULA）</a>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>よくある質問</h2>
+
+        <h3>MarkMargin Pro の購入を復元するには？</h3>
+        <p class="muted">
+          <strong>MarkMargin → 設定（⌘,）→ MarkMargin Pro</strong> を開き、<strong>「購入を復元」</strong>をクリックしてください。購入時と同じ Apple Account でサインインしていることをご確認ください。
+        </p>
+
+        <h3>サブスクリプションの管理・解約方法は？</h3>
+        <p class="muted">
+          サブスクリプションは Apple により管理されます。<a href="https://apps.apple.com/account/subscriptions" target="_blank" rel="noopener">Apple Account のサブスクリプション管理</a>、または macOS の <strong>システム設定 → Apple Account → メディアと購入 → サブスクリプション</strong> からいつでも変更・解約できます。
+        </p>
+
+        <h3>お問い合わせ先</h3>
+        <p class="muted">
+          不具合の報告やご要望は <a href="mailto:percyjackson950321@gmail.com">percyjackson950321@gmail.com</a> までお気軽にご連絡ください。
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <nav>
+        <a href="./">Support</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use (EULA)</a>
+        <a href="mailto:percyjackson950321@gmail.com">percyjackson950321@gmail.com</a>
+      </nav>
+      <div>Copyright &copy; 2026 MarkMargin. All rights reserved.</div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll('[data-set-lang]');
+      const sections = document.querySelectorAll('main[data-lang]');
+      function setLang(lang) {
+        buttons.forEach(b => b.classList.toggle('active', b.dataset.setLang === lang));
+        sections.forEach(s => s.classList.toggle('active', s.dataset.lang === lang));
+        document.documentElement.lang = lang === 'zh' ? 'zh-CN' : lang;
+      }
+      buttons.forEach(btn => btn.addEventListener('click', () => setLang(btn.dataset.setLang)));
+      const navLang = (navigator.language || 'en').toLowerCase();
+      if (navLang.startsWith('zh')) setLang('zh');
+      else if (navLang.startsWith('ja')) setLang('ja');
+    })();
+  </script>
+</body>
+</html>
